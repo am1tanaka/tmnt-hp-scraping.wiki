@@ -17,6 +17,11 @@ Java+Seleniumで検討。
     - 画像
       - リンクのファイル名で、imagesフォルダー内に同じファイル名で保存
       - http://www.tama-nt.org/htm/news/article/imagesフォルダー内
+    - カテゴリー1
+    - カテゴリー2
+    - カテゴリー3
+    - タグ1
+    - タグ2
 
 # 活動報告
 ## 定期総会

@@ -19,7 +19,6 @@ Java+Seleniumで検討。
       - http://www.tama-nt.org/htm/news/article/imagesフォルダー内
     - カテゴリー1
     - カテゴリー2
-    - カテゴリー3
     - タグ1
     - タグ2
 

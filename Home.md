@@ -1,4 +1,4 @@
-Java+Seleniumで検討。
+今後、利用するのでPHPUnit+Seleniumで作成。
 
 - ニュース一覧
   - http://www.tama-nt.org/htm/news/article/index.asp

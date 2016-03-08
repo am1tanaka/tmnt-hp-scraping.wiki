@@ -1,3 +1,12 @@
+# 使用する技術
+- URLの読み込み
+  - fopenで開けばよさそう
+  - http://php.net/manual/ja/wrappers.http.php
+- HTMLの解析
+  - HTMLをXML形式にしてから、XMLとしてパース
+  - https://blog.katty.in/1400
+
+# 取得内容
 今後、利用するのでPHPUnit+Seleniumで作成。
 
 - ニュース一覧
